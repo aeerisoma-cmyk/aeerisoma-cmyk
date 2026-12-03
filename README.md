@@ -1,15 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=aeerisoma-cmyk&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=small%20tools%20for%20working%20with%20AI&descSize=18&descAlignY=72" alt="aeerisoma-cmyk, small tools for working with AI" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020806,50:06200f,100:0b3d1c&height=200&section=header&text=%3E_%20aeerisoma-cmyk&fontSize=44&fontColor=39ff88&animation=fadeIn&desc=small%20tools%20for%20working%20with%20AI&descSize=20&descAlignY=72" alt="aeerisoma-cmyk, small tools for working with AI" width="100%"/>
 
-### Hi, I'm building small, sharp tools around AI 👋
+### `>_` Hi, I'm Jillali. I build small, sharp tools around AI
 
 I like tools that do one job, run with **zero dependencies**, and come with tests and a README you can read in two minutes. Here is what I'm shipping right now.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![AI tooling](https://img.shields.io/badge/AI%20tooling-6e40c9?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-06200f?style=for-the-badge&logo=javascript&logoColor=39ff88&labelColor=020806)
+![Python](https://img.shields.io/badge/Python-06200f?style=for-the-badge&logo=python&logoColor=39ff88&labelColor=020806)
+![Node.js](https://img.shields.io/badge/Node.js-06200f?style=for-the-badge&logo=nodedotjs&logoColor=39ff88&labelColor=020806)
+![AI tooling](https://img.shields.io/badge/AI%20tooling-0b3d1c?style=for-the-badge&labelColor=020806&color=0b3d1c)
 
-## 🧰 What I've built
+## `$` ls projects
 
 | Project | What it does |
 | --- | --- |
@@ -19,14 +19,14 @@ I like tools that do one job, run with **zero dependencies**, and come with test
 | 🧮 **[ai-dev-toolkit](https://github.com/aeerisoma-cmyk/ai-dev-toolkit)** | Dependency-free Python CLI tools for LLM work: text chunker, token and cost estimator, JSONL dataset validator. |
 | 📬 **[replytriage](https://github.com/aeerisoma-cmyk/replytriage)** | Sorts replies to outreach email (interested, no thanks, opt-out, bounce, out of office) and keeps an opt-out list. |
 
-## 🎯 How I work
+## `$` cat how-i-work.txt
 
 - Zero dependencies where possible, so things just run.
 - Every tool ships with tests and a clear README.
 - Honest limits: each README says what the tool does not do.
 
-## 🌱 Now
+## `$` now
 
 Adding something new and useful to this list, one tool at a time.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=90&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d1c,100:020806&height=90&section=footer" width="100%" alt=""/>
