@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020806,50:06200f,100:0b3d1c&height=200&section=header&text=%3E_%20aeerisoma-cmyk&fontSize=44&fontColor=39ff88&animation=fadeIn&desc=small%20tools%20for%20working%20with%20AI&descSize=20&descAlignY=72" alt="aeerisoma-cmyk, small tools for working with AI" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020806,50:06200f,100:0b3d1c&height=170&section=header&text=%3E_%20aeerisoma-cmyk&fontSize=44&fontColor=39ff88&desc=small%20tools%20for%20working%20with%20AI&descSize=20&descAlignY=68" alt="aeerisoma-cmyk, small tools for working with AI" width="100%"/>
 
 ### `>_` Hi, I'm Jillali. I build small, sharp tools around AI
 
